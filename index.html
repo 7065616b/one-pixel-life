@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#10111a"><title>한 픽셀의 나 · 라이프 러너</title><style>:root {
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#10111a"><title>김보균 · UNIST 인간중심디자인공학 편입 포트폴리오 | 한 픽셀의 나</title><style>:root {
   color-scheme: light;
   --ink: #43383e;
   --muted: #786d6c;
@@ -659,11 +659,14 @@ footer { padding: 23px 0 0; color: #85766c; font-size: 13px; }
 .opening:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(26,26,34,.94) 0%,rgba(28,27,33,.81) 26%,rgba(30,29,33,.32) 54%,transparent 75%),linear-gradient(0deg,#211c222e,transparent 44%)}
 .opening-figure{position:absolute;z-index:-2;left:70%;bottom:4%;width:clamp(92px,19%,235px);aspect-ratio:1;background-size:600% 700%;background-position:0 16.6667%;image-rendering:pixelated;pointer-events:none}
 .opening-copy{padding:5% 6.5%;position:relative;width:fit-content;max-width:100%}
-.opening-author{margin:0 0 clamp(9px,1.7vw,19px);font-size:clamp(12px,1.3vw,17px);font-weight:800;letter-spacing:.13em;color:#f5cf99}
-#openingTitle{position:relative;font:900 clamp(32px,6.4vw,80px)/1.16 "Malgun Gothic",sans-serif;margin:0;letter-spacing:-.075em;white-space:nowrap;color:#fff0d4}
+.opening-author{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:clamp(12px,1.15vw,15px);font-weight:700;color:#f5cf99}
+#gameLogo{position:relative;display:inline-block;padding-right:12px;border-right:1px solid #e5c6a780}
+#openingTitle{font:900 clamp(25px,5.1vw,64px)/1.17 "Malgun Gothic",sans-serif;margin:0;letter-spacing:-.055em;color:#fff0d4;text-shadow:1px 2px 0 #352a32}
+#openingTitle small{display:block;margin-bottom:4px;font-size:clamp(15px,1.65vw,22px);letter-spacing:-.025em}
+#openingTitle small span{font-size:.78em;letter-spacing:.04em}
 #openingTitle em{font-style:normal;color:#ffae70}
-#openingTitle canvas{display:block;width:clamp(206px,39vw,500px);height:auto;image-rendering:pixelated;filter:drop-shadow(3px 4px 0 #33232b)}
-#openingTitle.has-logo>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#gameLogo canvas{display:block;width:clamp(76px,8.5vw,108px);height:auto;image-rendering:pixelated}
+#gameLogo.has-logo>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .opening-line{margin:clamp(10px,1.5vw,18px) 0 clamp(20px,3.5vw,42px);font-size:clamp(13px,1.55vw,20px);line-height:1.55;color:#fff1db}
 .opening-actions{display:flex;align-items:center;gap:14px}.opening-actions button{cursor:pointer;font:800 clamp(13px,1.15vw,16px)/1.2 "Malgun Gothic",sans-serif}
 #startGame{min-height:44px;padding:10px 15px;background:#ffe5af;color:#322932;border:2px solid #fff3d3;border-right-color:#ba8b60;border-bottom-color:#ba8b60;box-shadow:0 3px 0 #342b2f;display:inline-flex;align-items:center;gap:8px}
@@ -721,7 +724,9 @@ footer { padding: 23px 0 0; color: #85766c; font-size: 13px; }
 .arcade[data-screen="opening"] .opening {aspect-ratio:auto;min-height:0}
 .arcade[data-screen="opening"] .opening-copy {padding:clamp(17px,2.5vw,35px) 5%}
 .arcade[data-screen="opening"] .opening-figure {width:clamp(88px,14%,182px)}
-.arcade[data-screen="opening"] .opening-line {margin:8px 0 14px}
+.arcade[data-screen="opening"] .opening-line {max-width:38em;margin:12px 0 16px;word-break:keep-all;text-shadow:0 1px 3px #18151b}
+.opening:before{background:linear-gradient(90deg,#191923f2 0%,#1a1923d9 38%,#1918216b 64%,transparent 88%)}
+@media(max-width:640px) and (orientation:portrait){.opening:before{background:linear-gradient(90deg,#191923ed,#191923ae 68%,#19192366)}}
 .arcade:not([data-screen="opening"]) #workGallery {display:none}
 #workGallery {padding:clamp(16px,2.6vw,32px) 0 10px}
 .gallery-header {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
@@ -760,11 +765,11 @@ footer { padding: 23px 0 0; color: #85766c; font-size: 13px; }
  <img id="openingArt" class="opening-art" alt="">
  <div class="opening-figure" id="openingFigure" aria-hidden="true"></div>
  <div class="opening-copy">
-  <p class="opening-author">김보균의 이야기</p>
-  <h1 id="openingTitle"><span>한 픽셀의 <em>나</em></span></h1>
-  <p class="opening-line">“좋아하는 사람한테 던지세요.”<br><small>제가 대학 축제 물풍선 팻말에 쓴 문구입니다.</small></p>
+  <p class="opening-author"><span id="gameLogo"><span>한 픽셀의 나</span></span>김보균의 편입 포트폴리오</p>
+  <h1 id="openingTitle"><small>울산과학기술원 <span lang="en">UNIST</span></small><em>인간중심디자인공학</em></h1>
+  <p class="opening-line">AI를 처음 쓰는 사람은 빈 입력창에서 어떻게 첫 질문을 꺼낼까요?<br><small>축제에서 팻말을 만들고 AI를 가르친 제가 UNIST에서 탐구하고 싶은 질문입니다.</small></p>
   <div class="opening-actions">
-   <button id="startHighlights" type="button">▶ 3개 빠르게 보기 <small id="highlightsLength">약 24초</small></button>
+   <button id="startHighlights" type="button">▶ 대표 작업 3개 보기 <small id="highlightsLength">약 24초</small></button>
    <button id="startGame" type="button"><span id="startLabel">전체 이야기 보기</span></button>
    <button id="startOver" type="button" hidden>전체 이야기 처음부터</button>
    <button id="previewInterview" type="button">면접 엔딩 미리 보기</button>
@@ -797,7 +802,7 @@ footer { padding: 23px 0 0; color: #85766c; font-size: 13px; }
  <span id="pickup" role="status"></span>
  <div id="endcard" hidden>
   <section id="admissionPrompt" aria-labelledby="admissionQuestion">
-   <p class="ending-note">“집 앞 논길에서 여기까지 달려왔습니다.”</p>
+   <p class="ending-note">울산과학기술원 인간중심디자인공학 편입 면접</p>
    <h2 id="admissionQuestion" tabindex="-1">이제 면접을 시작할까요?</h2>
    <div class="admission-actions">
     <button type="button" id="admissionYes">면접 시작하기</button>
@@ -807,11 +812,11 @@ footer { padding: 23px 0 0; color: #85766c; font-size: 13px; }
   <section id="admissionResult" aria-labelledby="admissionThanks" hidden>
    <div class="interview-greeting">
     <h2 id="admissionThanks" tabindex="-1">안녕하세요.<br><em>김보균</em>입니다.</h2>
-    <p class="ending-note">면접에서 뵙게 되어 반갑습니다.</p>
+    <p class="ending-note">UNIST에서 AI를 처음 쓰는 사람을 위한 첫 화면을 설계하고 싶습니다.</p>
     <nav class="ending-links" aria-label="엔딩 다시 보기">
      <button type="button" id="endingWorks">대표 작업 전체 보기</button>
      <button type="button" id="reconsiderAdmission">마지막 장면으로</button>
-     <button type="button" id="endReview">미래 경로 보기</button>
+     <button type="button" id="endReview">UNIST에서 해 보고 싶은 일</button>
     </nav>
    </div>
   </section>
@@ -839,10 +844,10 @@ footer { padding: 23px 0 0; color: #85766c; font-size: 13px; }
 <dialog id="mapMenu" class="game-dialog"><header><h2>생애 지도</h2><button class="button" data-close>닫기</button></header><div class="panel"><div id="progress"></div><ol id="routeList"></ol><button class="button" id="futureJump">미래 구간으로</button></div></dialog>
 <dialog id="settings" class="game-dialog"><header><h2>게임 설정</h2><button class="button" data-close>닫기</button></header><div class="panel"><h3>한 픽셀의 나</h3><p>길 위의 물건이 가까워지면 선택해 기억을 담으세요. 머리 위의 빛은 점프로 모을 수 있어요.</p><div class="setting-line"><span>효과음</span><button id="soundToggle" class="button" aria-pressed="false">꺼짐</button></div><div class="setting-line"><span>장면 이동</span><div><button id="prev" class="button">이전</button> <button id="nextScene" class="button">다음</button></div></div><div class="setting-line"><span>이 장면의 기억</span><button id="star" class="button" aria-pressed="false"></button></div><button id="restartRun" class="button">처음부터 달리기</button></div></dialog>
 <dialog id="endingBook" class="game-dialog wide"><header><h2>내가 달려온 길</h2><button class="button" data-close>닫기</button></header><section class="future" id="forecast" hidden aria-labelledby="forecastTitle">
-    <div class="future-intro"><p class="eyebrow">POSSIBLE FUTURES</p><h2 id="forecastTitle" tabindex="-1">지원서 다음의 이야기</h2>
-    <p>UNIST 인간중심디자인공학과에 진학한다면, 지금까지의 경험은 어떤 프로젝트로 이어질까?</p></div>
+    <div class="future-intro"><p class="eyebrow">POSSIBLE FUTURES</p><h2 id="forecastTitle" tabindex="-1">UNIST에서 해 보고 싶은 일</h2>
+    <p>인간중심디자인공학에 진학하면 어떤 문제부터 다뤄 볼 수 있을까? 지금까지의 경험에서 출발한 세 가지 상상이다.</p></div>
     <div class="ending-tabs" id="endingTabs" aria-label="미래 경로"></div>
-    <div class="intent-compare"><article><div class="chapter-label">지원서를 쓰는 지금 · 내 계획</div><h3>가르치면서 생긴 질문</h3><p>AI 활용을 강의하면서 나도 AI를 더 깊이 배우고 싶어졌다. 2학년 2학기인 지금은 AI 부트캠프사업단에서 근로장학생으로 일하며 UNIST 지원서를 쓰고 있다.</p></article>
+    <div class="intent-compare"><article><div class="chapter-label">지원서를 쓰는 지금 · 내 계획</div><h3>첫 질문을 돕는 화면</h3><p>AI 수업에서는 내가 옆에서 설명할 수 있다. 혼자 빈 입력창을 마주한 사람은 무엇을 보고 첫 질문을 쓸까? UNIST에서는 짧은 안내 문구를 넣은 시제품을 만들어, 처음 쓰는 사람이 자기 말로 질문을 적는지 직접 살펴보고 싶다.</p></article>
     <article><div class="chapter-label">이후를 상상한 AI · 미래 가설</div><h3 id="futureTitle"></h3><p id="futureSub"></p></article></div><div class="grounds" id="grounds"></div>
     <div class="cards" id="cards"></div><div class="endline" id="endline"></div>
     <details class="mechanism"><summary>이 미래를 어떻게 그렸나요?</summary><p id="how"></p></details>
@@ -1195,8 +1200,8 @@ window.LIFE_STORY = {
           age: '그 이후',
           title: '강의실에서 다시 배우는 나',
           place: 'AI 강의실',
-          body: 'AI 보조강사를 시작했다. 대표님께 좋은 인상을 남겨 계속 일하게 됐고, AI 활용을 강의할수록 나도 AI를 더 깊이 배우고 싶어졌다.',
-          caption: 'AI 보조강사로 시작해 직접 수업을 맡았다. 가르칠수록 AI를 더 깊이 공부하고 싶어졌다.',
+          body: 'AI 보조강사를 시작했다. 대표님께 좋은 인상을 남겨 계속 일하게 됐고, AI 활용을 강의할수록 나도 AI를 더 깊이 배우고 싶어졌다. 이제는 강사가 옆에 없을 때도 처음 쓰는 사람이 자기 말로 질문을 적을 수 있는 화면을 만들어 보고 싶다.',
+          caption: 'AI 보조강사로 시작해 직접 수업을 맡았다. 내가 옆에 없어도 첫 질문을 꺼낼 수 있게 하려면 화면에 어떤 힌트가 필요할까?',
           showcase: true,
           object: 'AI 수업 노트',
           detail: 'AI 보조강사 · AI 활용 강의',
@@ -1217,13 +1222,13 @@ window.LIFE_STORY = {
         },
         {
           age: '현재 · 2학년 2학기',
-          title: '아직 쓰는 중인 다음 장',
-          place: 'UNIST 지원서 앞',
-          body: '지금은 2학년 2학기다. AI 부트캠프사업단에서 근로장학생으로 근무하고 있다. AI 활용을 가르치며 생긴 궁금증을 더 깊이 공부하고 싶어 UNIST 지원서를 쓰고 있다.',
-          caption: '2학년 2학기, AI 부트캠프사업단 근로장학생으로 일하며 UNIST 지원서를 쓰고 있다.',
+          title: 'UNIST 인간중심디자인공학으로',
+          place: '울산과학기술원 편입 지원서',
+          body: '지금은 2학년 2학기다. AI 부트캠프사업단에서 근로장학생으로 근무하고 있다. 울산과학기술원 인간중심디자인공학 편입을 준비하고 있다. 처음 AI를 쓰는 사람이 어디서 멈추는지 관찰하고, 그 자리에서 도움이 되는 화면을 설계하는 법을 배우고 싶다.',
+          caption: '2학년 2학기, AI 부트캠프사업단에서 일하며 UNIST 인간중심디자인공학 편입을 준비한다.',
           showcase: true,
           object: '작성 중인 지원서',
-          detail: 'AI 부트캠프사업단 근로장학생으로 일하며 UNIST 지원서를 작성 중이다.',
+          detail: 'AI 부트캠프사업단 근로장학생 · UNIST 인간중심디자인공학 편입 준비',
           art: 'workbench',
           actor: 'designer',
           clue: 'trust'
@@ -2313,7 +2318,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open']});
   document.addEventListener('visibilitychange',sync);
   reduced.addEventListener('change',e=>{if(e.matches){paused=true;sync();}});
-  $('openingArt').src = art.festival;
+  $('openingArt').src = art.campus;
   $('openingFigure').style.backgroundImage = 'url("' + art['run-sprites'] + '")';
   if (current > 0) {
     $('startLabel').textContent = '전체 이야기 이어보기';
@@ -2332,8 +2337,8 @@ document.addEventListener('DOMContentLoaded', () => {
     ink.fillStyle = '#fff0d4'; ink.fillText('한 픽셀의', 1, 28);
     ink.fillStyle = '#ffae70'; ink.fillText('나', lastX + 1, 28);
     logo.setAttribute('aria-hidden','true');
-    $('openingTitle').append(logo);
-    $('openingTitle').classList.add('has-logo');
+    $('gameLogo').append(logo);
+    $('gameLogo').classList.add('has-logo');
   }
 });
 
